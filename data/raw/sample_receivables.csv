@@ -1,0 +1,13 @@
+invoice_id,customer_id,customer_name,issue_date,due_date,paid_date,amount,amount_paid,status
+INV-1001,C-001,Acme Comercio,2026-10-01,2026-10-31,2026-10-30,12500.00,12500.00,paid
+INV-1002,C-002,Brisa Tecnologia,2026-10-05,2026-11-05,,18900.00,0.00,open
+INV-1003,C-003,Cafe Aurora,2026-10-10,2026-11-10,2026-11-18,4200.00,4200.00,paid
+INV-1004,C-001,Acme Comercio,2026-11-01,2026-11-20,,8300.00,2500.00,partial
+INV-1005,C-004,Delta Logistica,2026-09-01,2026-10-01,,27500.00,0.00,open
+INV-1006,C-005,Estrela Design,2026-11-10,2026-12-15,,6100.00,0.00,open
+INV-1007,C-002,Brisa Tecnologia,2026-09-05,2026-10-05,2026-10-20,15750.00,15750.00,paid
+INV-1008,C-006,Futura Saude,2026-08-01,2026-09-01,,9400.00,1000.00,partial
+INV-1009,C-003,Cafe Aurora,2026-11-15,2026-12-01,,3200.00,0.00,open
+INV-1010,C-004,Delta Logistica,2026-10-15,2026-11-15,,11800.00,0.00,open
+INV-1011,C-007,Girassol Educacao,2026-10-20,2026-11-19,2026-11-19,7800.00,7800.00,paid
+INV-1012,C-006,Futura Saude,2026-07-01,2026-08-01,,6400.00,0.00,open
